@@ -1,0 +1,4 @@
+infix, prefix, postfix
+(((2+(3*4)-(6^2)-(7*2)/6)))    infix
+--+2*34^62/*726  prefix(calculate using 2 stacks, one for nums, one for operators)
+234*+62^-72*6/-  postfix(calculate  postfix expressions using stack logic, this one is simpler)
